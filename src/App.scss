@@ -1,0 +1,15 @@
+$primary : #134;
+@import './Sass/Bootstarp.scss';
+@import './Auth/Auth.scss';
+@import './Components/ScreenLoder/ScreenLoder.scss';
+@import './Pages/Frontend/PageNotFound/PageNotFound.scss';
+
+#root{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex:  1 0 auto;
+}
